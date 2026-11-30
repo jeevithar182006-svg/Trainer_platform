@@ -1,0 +1,95 @@
+Develop a complete, professional Trainer Management Platform using ONLY Python, Flask, HTML5, CSS3, Bootstrap 5, Jinja2 templates, and SQLite. Do NOT use React, Angular, Vue, Next.js, Tailwind CSS, Node.js, or any frontend framework. Bootstrap is the only permitted CSS framework. Use vanilla JavaScript only when necessary.
+
+PROJECT OBJECTIVE:
+Build a responsive web application that helps an organization manage trainers, students, training batches, courses, schedules, attendance, performance, and reports.
+
+USER ROLES:
+1. Admin: Full access to the platform.
+2. Trainer: Manage assigned batches, students, attendance, schedules, and progress.
+3. Student: View assigned courses, trainer details, schedules, attendance, and progress.
+
+CORE MODULES:
+1. Authentication: Registration, login, logout, password hashing, role-based access control, session management, and profile management.
+2. Admin Dashboard: Total trainers, students, courses, active batches, upcoming sessions, attendance statistics, and recent activities.
+3. Trainer Management: Add, edit, view, search, filter, and deactivate trainers. Store name, email, phone, specialization, skills, experience, joining date, qualification, and status.
+4. Student Management: Add, edit, view, search, and filter students. Store student details, contact information, enrollment date, and assigned batch.
+5. Course Management: Create, update, view, and delete courses. Store course name, description, duration, syllabus, level, and assigned trainer.
+6. Batch Management: Create batches, assign trainers and students, set batch capacity, start date, end date, and status.
+7. Schedule Management: Create and manage training sessions with date, time, topic, trainer, batch, and meeting link or classroom location.
+8. Attendance Management: Trainers can mark student attendance as Present, Absent, or Late. Admins can view attendance reports.
+9. Performance Tracking: Record assessments, marks, feedback, strengths, weaknesses, and student progress.
+10. Reports: Generate trainer reports, student reports, course reports, batch reports, and attendance summaries. Include CSV export.
+11. Notifications: Display upcoming sessions, announcements, and important updates.
+12. Profile Settings: Allow users to update their profile and change passwords.
+
+TECHNOLOGY RESTRICTIONS:
+Backend: Python and Flask.
+Frontend: HTML5, CSS3, Bootstrap 5, Jinja2.
+Database: SQLite using Flask-SQLAlchemy.
+Forms: Flask-WTF or standard Flask forms.
+Icons: Bootstrap Icons.
+Charts: Use Chart.js only if necessary, without introducing another frontend framework.
+JavaScript: Vanilla JavaScript only.
+
+STRICTLY DO NOT USE:
+React, Angular, Vue.js, Next.js, Tailwind CSS, Material UI, jQuery, Node.js, or any other frontend framework or UI library. Do not build a separate frontend application. Flask must serve all HTML pages using Jinja2 templates.
+
+DATABASE TABLES:
+Users, Trainers, Students, Courses, Batches, BatchStudents, Schedules, Attendance, Assessments, Performance, Notifications.
+Create proper primary keys, foreign keys, relationships, and validation.
+
+UI/UX REQUIREMENTS:
+Create a modern, professional admin dashboard with a clean sidebar, top navigation bar, summary cards, tables, search, filters, forms, modal dialogs, and responsive layouts. Use a consistent color palette, professional typography, suitable spacing, and Bootstrap components. Create separate dashboards for Admin, Trainer, and Student roles. Ensure the application works on desktop, tablet, and mobile.
+
+PROJECT STRUCTURE:
+trainer_management/
+    app.py
+    config.py
+    models.py
+    requirements.txt
+    instance/
+        trainer_management.db
+    templates/
+        base.html
+        login.html
+        register.html
+        admin_dashboard.html
+        trainer_dashboard.html
+        student_dashboard.html
+        trainers/
+        students/
+        courses/
+        batches/
+        schedules/
+        attendance/
+        reports/
+        profile/
+    static/
+        css/style.css
+        js/script.js
+        images/
+
+DEVELOPMENT INSTRUCTIONS:
+1. First explain the architecture and database relationships.
+2. Create the complete project folder structure.
+3. Provide installation commands and requirements.txt.
+4. Develop the Flask backend and database models.
+5. Implement authentication and role-based authorization.
+6. Develop each module one by one.
+7. Create reusable Jinja2 templates and a common base layout.
+8. Add form validation and error handling.
+9. Add sample/demo data for testing.
+10. Test all CRUD operations and user permissions.
+11. Provide exact commands to run the application on Windows using VS Code.
+12. Explain where every file should be created and provide complete, copy-paste-ready code.
+
+IMPORTANT RULES:
+- Do not skip any required files.
+- Do not provide incomplete code or pseudocode.
+- Ensure all routes, templates, database models, and links work together.
+- Do not change the technology stack.
+- Explain the code in simple beginner-friendly language.
+- Build the project step by step and wait for confirmation after completing each major stage.
+
+FINAL GOAL:
+Deliver a fully functional, secure, responsive, professional Trainer Management Platform suitable for a real-world organization and for demonstrating as a software development project.
